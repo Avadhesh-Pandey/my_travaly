@@ -4,12 +4,14 @@ MyTravaly is a demo Flutter app for booking hotels, resorts, and homestays, buil
 
 ## Feature
 
+<pre>
 Google Sign-In authentication
 Local search functionality
 Clean Architecture (Domain / Data / Presentation layers)
 Infinite scroll pagination
 Cached image loading
 Dependency injection for testability and modularity
+</pre>  
 
 ## Tech Stack
 
@@ -28,8 +30,7 @@ Architecture: Clean Architecture + BLoC Pattern
 | Local Storage        | `shared_preferences`         |
 
 ## Project Structure
-
-
+<pre>
 lib/
 ├── core/
 │   ├── di/                # Dependency injection setup
@@ -54,5 +55,6 @@ lib/
 │       ├── utility/       # Common utilities
 │       └── view_model/    # View models or controllers
 │
-├── firebase_options.dart  # Firebase configuration
 └── main.dart              # App entry point
+</pre>  
+
