@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "709263449795",
+    "project_id": "mytravel-7d646",
+    "storage_bucket": "mytravel-7d646.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:709263449795:android:c739ce01f8db5dc8398c76",
+        "android_client_info": {
+          "package_name": "com.my.travaly.my_travaly"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "709263449795-4u214qhmg7ihukc64b733ca1562f5870.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOgX7nbm7mu_Ey9GvB_7fYDtDi7lR0Bvo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "709263449795-4u214qhmg7ihukc64b733ca1562f5870.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
