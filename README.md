@@ -2,6 +2,11 @@
 
 MyTravaly is a demo Flutter app for booking hotels, resorts, and homestays, built using Clean Architecture and Google Sign-In.
 
+<img width="200" alt="Screenshot_1762320582" src="https://github.com/user-attachments/assets/fb7e0521-9b09-4bc0-a54b-5bda96240244" />
+&nbsp;
+&nbsp;
+<img width="200" alt="Screenshot_1762320721" src="https://github.com/user-attachments/assets/46330759-3c97-45df-b5fc-7e48b3201cf3" />
+
 ## Feature
 
 <pre>
